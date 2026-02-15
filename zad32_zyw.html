@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 32 Zywicki</title>
+
+<script type="text/javascript">
+
+
+function Wiezowiec(ile_pieter, wysokosc, miasto, rok_budowy) {
+    this.ile_pieter = ile_pieter;
+    this.wysokosc = wysokosc;
+    this.miasto = miasto;
+    this.rok_budowy = rok_budowy;
+}
+
+
+Wiezowiec.prototype.Wiezowiec_wyswietl_Zywicki = function() {
+    document.write("Obiekt: Wiezowiec<br>");
+    document.write("Pola: ile_pieter, wysokosc, miasto, rok_budowy<br>");
+    document.write("Metoda: Wiezowiec_wyswietl_Zywicki<br>");
+};
+
+
+var wiez1 = new Wiezowiec(50, "200 m", "Warszawa", 2015);
+var wiez2 = new Wiezowiec(40, "180 m", "Kraków", 2010);
+var wiez3 = new Wiezowiec(60, "250 m", "Gdańsk", 2020);
+
+
+document.write("Dostęp do właściwości obiektów:<br>");
+document.write("Wiezowiec1: " + wiez1.ile_pieter + ", " + wiez1.wysokosc + ", " + wiez1.miasto + ", " + wiez1.rok_budowy + "<br>");
+document.write("Wiezowiec2: " + wiez2.ile_pieter + ", " + wiez2.wysokosc + ", " + wiez2.miasto + ", " + wiez2.rok_budowy + "<br>");
+document.write("Wiezowiec3: " + wiez3.ile_pieter + ", " + wiez3.wysokosc + ", " + wiez3.miasto + ", " + wiez3.rok_budowy + "<br>");
+
+
+wiez1.Wiezowiec_wyswietl_Zywicki();
+wiez2.Wiezowiec_wyswietl_Zywicki();
+wiez3.Wiezowiec_wyswietl_Zywicki();
+
+
+wiez1.anteny = 5;
+wiez1.Wiezowiec_pokaz_Zywicki = function() {
+    document.write("Nowe pole: anteny<br>");
+    document.write("Nowa metoda: Wiezowiec_pokaz_Zywicki<br>");
+};
+
+
+wiez1.Wiezowiec_pokaz_Zywicki();
+
+</script>
+</head>
+<body>
+
+<p style="font-size:20px;">
+Programowanie obiektowe (nr 32)
+</p>
+
+</body>
+</html>

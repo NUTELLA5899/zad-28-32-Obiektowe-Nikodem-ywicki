@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 22 KOD Zywicki</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 22 – pole i obwód prostokąta</h2>
+
+<pre>
+// Autor: Zywicki
+
+function Pole_Zywicki(a_zyw, b_zyw) {
+    return a_zyw* b_zyw;
+}
+
+function Obw_Zywicki(a_zyw, b_zyw) {
+    return 2 * (a_zyw + b_zyw);
+}
+
+var a_dana_zyw = parseFloat(prompt("Podaj długość a prostokąta:", ""));
+var b_dana_zyw = parseFloat(prompt("Podaj długość b prostokąta:", ""));
+
+var pole = Pole_Zywicki(a_dana_zyw, b_dana_zyw);
+var obw = Obw_Zywicki(a_dana_zyw, b_dana_zyw);
+
+document.write("<h3>Prostokąt:</h3>");
+document.write("Pole = " + pole.toFixed(2) + "<br>");
+document.write("Obwód = " + obw.toFixed(2) + "<br>");
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie walec KOD Zywicki</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy – obliczanie V i Pc walca</h2>
+
+<pre>
+// Autor: Zywicki
+
+function V(r, h) {
+    r_liczba = parseFloat(r);
+    h_liczba = parseFloat(h);
+    V_wynik = Math.PI * r_liczba * r_liczba * h_liczba;
+    document.getElementsByName('obj')[0].value = V_wynik.toFixed(2);
+    alert("V = " + V_wynik.toFixed(2) + " cm^3");
+    pokaz1.innerHTML = "V = " + V_wynik.toFixed(2) + " cm^3" + "<br>";
+}
+
+function Pc(r, h) {
+    r_liczba = parseFloat(r);
+    h_liczba = parseFloat(h);
+    Pc_wynik = 2 * Math.PI * r_liczba * r_liczba + 2 * Math.PI * r_liczba * h_liczba;
+    document.getElementsByName('pole')[0].value = Pc_wynik.toFixed(2);
+    alert("Pc = " + Pc_wynik.toFixed(2) + " cm^2");
+    pokaz2.innerHTML = "Pc = " + Pc_wynik.toFixed(2) + " cm^2";
+}
+</pre>
+
+</body>
+</html>

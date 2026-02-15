@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 20 KOD Kowalski</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 20 – obliczanie długości boków trójkąta</h2>
+
+<pre>
+// Autor: Kowalski
+
+// Funkcje do obliczania długości boków
+function AB_kry(Ax, Ay, Bx, By) {
+    return Math.sqrt(Math.pow(Bx - Ax, 2) + Math.pow(By - Ay, 2));
+}
+
+function BC_kry(Bx, By, Cx, Cy) {
+    return Math.sqrt(Math.pow(Cx - Bx, 2) + Math.pow(Cy - By, 2));
+}
+
+function AC_kry(Ax, Ay, Cx, Cy) {
+    return Math.sqrt(Math.pow(Cx - Ax, 2) + Math.pow(Cy - Ay, 2));
+}
+
+// Wczytywanie danych z promptów
+var xa_kow = parseFloat(prompt("Podaj współrzędną x punktu A:", ""));
+var ya_kow = parseFloat(prompt("Podaj współrzędną y punktu A:", ""));
+var xb_kow = parseFloat(prompt("Podaj współrzędną x punktu B:", ""));
+var yb_kow = parseFloat(prompt("Podaj współrzędną y punktu B:", ""));
+var xc_kow = parseFloat(prompt("Podaj współrzędną x punktu C:", ""));
+var yc_kow = parseFloat(prompt("Podaj współrzędną y punktu C:", ""));
+
+// Obliczanie długości boków
+var AB = AB_kry(xa_kow, ya_kow, xb_kow, yb_kow);
+var BC = BC_kry(xb_kow, yb_kow, xc_kow, yc_kow);
+var AC = AC_kry(xa_kow, ya_kow, xc_kow, yc_kow);
+
+// Wyświetlanie wyników
+document.write("<h3>Długości boków trójkąta:</h3>");
+document.write("AB = " + AB.toFixed(2) + "<br>");
+document.write("BC = " + BC.toFixed(2) + "<br>");
+document.write("AC = " + AC.toFixed(2) + "<br>");
+</pre>
+
+</body>
+</html>

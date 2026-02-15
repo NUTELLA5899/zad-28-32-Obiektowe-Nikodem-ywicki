@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 31 Zywicki</title>
+
+<script type="text/javascript">
+
+var Wiezowiec = {
+    ile_pieter: "50",
+    wysokosc: "200 m",
+    miasto: "Warszawa",
+
+    Wiezowiec_wyswietl_Zywicki: function () {
+        document.write("Obiekt: Wiezowiec<br>");
+        document.write("Pola: ile_pieter, wysokosc, miasto<br>");
+        document.write("Metoda: Wiezowiec_wyswietl_Zywicki<br>");
+    }
+};
+
+
+Wiezowiec.rok_budowy = 2015;
+
+
+Wiezowiec.Wiezowiec_pokaz_Zywicki = function () {
+    document.write("Nowe pole: rok_budowy<br>");
+    document.write("Nowa metoda: Wiezowiec_pokaz_Zywicki<br>");
+};
+
+
+function uruchom_program() {
+    Wiezowiec.Wiezowiec_wyswietl_Zywicki();
+    Wiezowiec.Wiezowiec_pokaz_Zywicki();
+}
+
+</script>
+
+</head>
+
+<body>
+
+<p style="font-size:20px;">
+Programowanie obiektowe (nr 31)
+</p>
+
+<button onclick="uruchom_program()">Uruchom zadanie</button>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zywicki Zadanie 20 – KOD</title>
+<meta charset="UTF-8">
+</head>
+<body>
+
+<h2>Kod programu</h2>
+
+<pre>
+function AB_kry() {
+    var xa = parseFloat(document.getElementById("xa_zyw").value);
+    var ya = parseFloat(document.getElementById("ya_zyw").value);
+    var xb = parseFloat(document.getElementById("xb_zyw").value);
+    var yb = parseFloat(document.getElementById("yb_zyw").value);
+    var ab = Math.sqrt( Math.pow((xb-xa),2) + Math.pow((yb-ya),2) );
+    return ab;
+}
+
+function BC_kry() {
+    var xb = parseFloat(document.getElementById("xb_zyw").value);
+    var yb = parseFloat(document.getElementById("yb_zyw").value);
+    var xc = parseFloat(document.getElementById("xc_zyw").value);
+    var yc = parseFloat(document.getElementById("yc_zyw").value);
+    var bc = Math.sqrt( Math.pow((xc-xb),2) + Math.pow((yc-yb),2) );
+    return bc;
+}
+
+function AC_kry() {
+    var xa = parseFloat(document.getElementById("xa_zyw").value);
+    var ya = parseFloat(document.getElementById("ya_zyw").value);
+    var xc = parseFloat(document.getElementById("xc_zyw").value);
+    var yc = parseFloat(document.getElementById("yc_zyw").value);
+    var ac = Math.sqrt( Math.pow((xc-xa),2) + Math.pow((yc-ya),2) );
+    return ac;
+}
+</pre>
+
+</body>
+</html>

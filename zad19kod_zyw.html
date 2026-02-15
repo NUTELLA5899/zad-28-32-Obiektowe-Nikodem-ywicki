@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 19 KOD Zywicki</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy – kwadrat (pole i obwód)</h2>
+
+<pre>
+// Autor: Zywicki
+
+function pole() {
+    var a = parseFloat(document.getElementById('dlugosc').value);
+    var b = a * a;
+    document.getElementById("nazwa").innerHTML = "Pole kwadratu = " + b.toFixed(2) + " cm^2";
+}
+
+function obwod() {
+    var a = parseFloat(document.getElementById('dlugosc').value);
+    var b = 4 * a;
+    document.getElementById("nazwa").innerHTML = "Obwód kwadratu = " + b.toFixed(2) + " cm";
+}
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 27 KOD Zywicki</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 27 – lot samolotu</h2>
+
+<pre>
+// Autor: Zywicki
+
+function H_Zywicki(s, odl) {
+    return Math.sqrt(Math.pow(s, 2) - Math.pow(odl, 2));
+}
+
+function Kat_Zywicki(s, h) {
+    return Math.asin(h / s) * (180 / Math.PI);
+}
+
+var odl_zyw parseFloat(prompt("Podaj odległość Artur–Dawid (odl_zyw):", ""));
+var s_zyw parseFloat(prompt("Podaj drogę samolotu s_zyw:", ""));
+
+if (s_zyw odl_zyw) {
+    alert("s_kow musi być większe od odl_zyw!");
+} else {
+    var h_kow = H_Zywicki(s_zyw, odl_zyw);
+    var kat_kow = Kat_Zywicki(s_zyw, h_);
+
+    document.write("<h3>Lot samolotu:</h3>");
+    document.write("Wysokość h_zywZywicki = " + h_zyw.toFixed(2) + "<br>");
+    document.write("Kąt startu kat_zyw = " + kat_zyw.toFixed(2) + "°<br>");
+}
+</pre>
+
+</body>
+</html>

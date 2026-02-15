@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Zadanie 25 Zywicki</title>
+</head>
+<body>
+
+<div style="color:blue; font-size:28px;">
+
+<script>
+
+
+var No_zyw = parseFloat(prompt("Podaj ilość początkową No [szt]:",""));
+var t_zyw = parseFloat(prompt("Podaj czas t [lata]:",""));
+var Tpol_zyw = parseFloat(prompt("Podaj T1/2 [lata]:",""));
+
+
+var lambda_zyw = Math.log(2) / Tpol_zyw;
+
+
+var N_zyw = No_zyw * Math.pow(Math.E, (-lambda_zyw * t_zyw));
+
+
+document.write("No = "+No_zyw+" szt<br>");
+document.write("t = "+t_zyw+" lat<br>");
+document.write("T1/2 = "+Tpol_zyw+" lat<br><br>");
+
+document.write("λ = "+lambda_zyw.toFixed(7)+" 1/rok<br><br>");
+
+document.write("N(t) = "+N_zyw.toFixed(2)+" szt<br><br>");
+
+</script>
+
+</div>
+
+</body>
+</html>

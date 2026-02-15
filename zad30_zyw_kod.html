@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 30 Zywicki - KOD</title>
+</head>
+
+<body>
+
+<p style="font-size:20px;">
+programowanie obiektowe (nr 31) - KOD
+</p>
+
+<textarea style="width:100%; height:600px;">
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 30 Zywicki</title>
+
+<script type="text/javascript">
+
+var Wiezowiec = {
+    ile_pieter: "50",
+    wysokosc: "200 m",
+    miasto: "Warszawa",
+
+    Wiezowiec_wyswietl_Zywicki: function () {
+        document.write("<b>Nazwa obiektu:</b> Wiezowiec<br><br>");
+        document.write("<b>Pola obiektu:</b><br>");
+        document.write("ile_pieter: " + this.ile_pieter + "<br>");
+        document.write("wysokosc: " + this.wysokosc + "<br>");
+        document.write("miasto: " + this.miasto + "<br><br>");
+        document.write("<b>Nazwa metody:</b> Wiezowiec_wyswietl_Zywicki");
+    }
+};
+
+function pokaz_opis() {
+    document.getElementById("opis").innerHTML =
+    "Programowanie obiektowe<br>" +
+    "Obiekt: Wiezowiec<br>" +
+    "Pola: ile_pieter, wysokosc, miasto<br>" +
+    "Metoda: Wiezowiec_wyswietl_Zywicki";
+}
+
+function uruchom_kod() {
+    Wiezowiec.Wiezowiec_wyswietl_Zywicki();
+}
+
+</script>
+</head>
+
+<body>
+
+<p style="font-size: 20px">
+programowanie obiektowe (nr 31)
+</p>
+
+<button onclick="pokaz_opis()">Pokaż opis zadania</button>
+<button onclick="uruchom_kod()">Uruchom kod</button>
+
+<p id="opis"></p>
+
+</body>
+</html>
+
+</textarea>
+
+</body>
+</html>
